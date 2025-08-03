@@ -7,7 +7,7 @@ import express from "express";
 import Interview from "../models/InterviewModel.js";
 import Report from "../models/ReportModel.js";
 import User from "../models/UserModel.js";
-import firebaseAuthMiddleware from "../middleware/firebaseAuthMiddleware.js";
+//import firebaseAuthMiddleware from "../middleware/firebaseAuthMiddleware.js";
 import multer from "multer";
 import cloudinary from "../utils/cloudinary.js";
 import streamifier from "streamifier";
